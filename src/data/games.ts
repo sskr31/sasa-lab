@@ -18,6 +18,17 @@ export interface GameItem {
  */
 export const GAMES: GameItem[] = [
   {
+    id: 'orbit-loom',
+    title: 'Orbit Loom',
+    description:
+      '角度と強さを決めて発射するだけ。惑星の重力にゆだねて光の軌道を織りなす、まったり宇宙サンドボックス。',
+    url: 'https://orbit-loom-sasa-lab-games.pages.dev/',
+    icon: '/icons/orbit-loom.svg',
+    category: '2d',
+    tag: '宇宙サンドボックス',
+    accent: '#3A66B0',
+  },
+  {
     id: 'pocket-fishing',
     title: 'ぽけっと つり',
     subtitle: 'Pocket Fishing',
