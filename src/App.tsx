@@ -3,6 +3,7 @@ import { pathToPageId, type PageId } from './data/nav';
 import { Header } from './components/Header';
 import { GamesPage } from './components/GamesPage';
 import { PlaceholderPage } from './components/PlaceholderPage';
+import { SasaBackground } from './components/SasaBackground';
 
 export function App() {
   const [currentPage, setCurrentPage] = useState<PageId>(() =>
@@ -27,6 +28,7 @@ export function App() {
 
   return (
     <div className="app-shell">
+      <SasaBackground />
       <Header currentPage={currentPage} onNavigate={handleNavigate} />
 
       <main className="site-main container">

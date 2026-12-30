@@ -13,7 +13,7 @@ const PAGE_COPY: Record<
     title: 'プロフィール',
     lead: 'sasa-lab についてや、自己紹介・リンクなどを載せる予定です。',
     note: 'ただいま準備中です。',
-    accent: '#2E8B63',
+    accent: '#D4652A',
   },
 };
 

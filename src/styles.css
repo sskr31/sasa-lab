@@ -17,6 +17,11 @@
   --accent-orange: #e27d3b;
   --accent-red: #d44a52;
 
+  /* レッサーパンダをイメージした温かな栗色オレンジ */
+  --accent-panda: #d4652a;
+  --accent-panda-hover: #bf5720;
+  --accent-panda-soft: rgba(212, 101, 42, 0.11);
+
   --shadow-sm: 0 2px 8px rgba(74, 62, 46, 0.05);
   --shadow-md: 0 10px 26px rgba(74, 62, 46, 0.09);
   --shadow-icon: 0 8px 18px rgba(74, 62, 46, 0.14);
@@ -64,9 +69,39 @@ button {
 }
 
 .app-shell {
+  position: relative;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
+  isolation: isolate;
+}
+
+/* 背景の笹シルエット */
+.sasa-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  color: var(--accent-green);
+}
+
+.sasa-bg-tr {
+  position: absolute;
+  top: -12px;
+  right: -18px;
+  width: clamp(340px, 50vw, 660px);
+  height: auto;
+  opacity: 0.095;
+}
+
+.sasa-bg-bl {
+  position: absolute;
+  bottom: -16px;
+  left: -18px;
+  width: clamp(300px, 44vw, 560px);
+  height: auto;
+  opacity: 0.08;
 }
 
 .container {
@@ -162,13 +197,15 @@ button {
 
 .nav-link.is-active {
   background-color: var(--surface);
-  color: var(--accent-green);
+  color: var(--accent-panda);
   font-weight: 700;
   box-shadow: 0 1px 3px rgba(74, 62, 46, 0.08);
 }
 
 /* Main */
 .site-main {
+  position: relative;
+  z-index: 1;
   flex: 1;
   padding-top: clamp(28px, 5vw, 48px);
   padding-bottom: clamp(48px, 8vw, 80px);
@@ -204,8 +241,8 @@ button {
   align-items: center;
   padding: 3px 11px;
   border-radius: 999px;
-  background-color: var(--surface-muted);
-  color: var(--ink-secondary);
+  background-color: var(--accent-panda-soft);
+  color: var(--accent-panda);
   font-size: 0.8rem;
   font-weight: 700;
   white-space: nowrap;
@@ -246,7 +283,7 @@ button {
 
 .filter-chip.is-active {
   background-color: var(--surface);
-  color: var(--ink);
+  color: var(--accent-panda);
   font-weight: 700;
   box-shadow: 0 1px 4px rgba(74, 62, 46, 0.1);
 }
@@ -275,7 +312,7 @@ button {
 .game-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
-  border-color: var(--border-strong);
+  border-color: color-mix(in srgb, var(--accent-panda) 36%, var(--border));
 }
 
 .game-card:focus-visible,
@@ -283,7 +320,7 @@ button {
 .filter-chip:focus-visible,
 .primary-button:focus-visible,
 .brand:focus-visible {
-  outline: 2.5px solid var(--accent-green);
+  outline: 2.5px solid var(--accent-panda);
   outline-offset: 2px;
 }
 
@@ -391,8 +428,13 @@ button {
   gap: 4px;
   font-size: 0.85rem;
   font-weight: 700;
-  color: var(--accent-green);
+  color: var(--accent-panda);
   white-space: nowrap;
+  transition: color 0.18s ease;
+}
+
+.game-card:hover .game-card-cta {
+  color: var(--accent-panda-hover);
 }
 
 .game-card-arrow {
@@ -460,7 +502,7 @@ button {
 
 .primary-button {
   border: 0;
-  background-color: var(--accent-green);
+  background-color: var(--accent-panda);
   color: #ffffff;
   padding: 10px 22px;
   border-radius: 999px;
@@ -468,16 +510,18 @@ button {
   font-weight: 700;
   cursor: pointer;
   white-space: nowrap;
-  transition: opacity 0.18s ease, transform 0.18s ease;
+  transition: background-color 0.18s ease, transform 0.18s ease;
 }
 
 .primary-button:hover {
-  opacity: 0.92;
+  background-color: var(--accent-panda-hover);
   transform: translateY(-1px);
 }
 
 /* Footer */
 .site-footer {
+  position: relative;
+  z-index: 1;
   border-top: 1px solid var(--border);
   padding-block: 22px;
   padding-bottom: calc(22px + env(safe-area-inset-bottom));
