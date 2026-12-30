@@ -1,4 +1,4 @@
-export type PageId = 'games' | 'notes' | 'diary' | 'about';
+export type PageId = 'games' | 'about';
 
 export interface NavItem {
   id: PageId;
@@ -8,8 +8,6 @@ export interface NavItem {
 
 export const NAV_ITEMS: NavItem[] = [
   { id: 'games', label: 'ゲーム', path: '/' },
-  { id: 'notes', label: 'メモ', path: '/notes' },
-  { id: 'diary', label: '日記', path: '/diary' },
   { id: 'about', label: 'プロフィール', path: '/about' },
 ];
 

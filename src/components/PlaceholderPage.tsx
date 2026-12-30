@@ -9,18 +9,6 @@ const PAGE_COPY: Record<
   Exclude<PageId, 'games'>,
   { title: string; lead: string; note: string; accent: string }
 > = {
-  notes: {
-    title: 'メモ',
-    lead: '開発の気づきやアイデア、技術メモをまとめていく予定です。',
-    note: 'ただいま準備中です。',
-    accent: '#3A66B0',
-  },
-  diary: {
-    title: '日記',
-    lead: '日々の制作記録やちょっとした出来事をゆるく書く予定です。',
-    note: 'ただいま準備中です。',
-    accent: '#E27D3B',
-  },
   about: {
     title: 'プロフィール',
     lead: 'sasa-lab についてや、自己紹介・リンクなどを載せる予定です。',
