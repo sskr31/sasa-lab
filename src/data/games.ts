@@ -18,6 +18,18 @@ export interface GameItem {
  */
 export const GAMES: GameItem[] = [
   {
+    id: 'zoo-rooms',
+    title: 'どうぶつの ヒミツはっけん！',
+    subtitle: 'どうぶつえん おせわゲーム',
+    description:
+      'おそうじ・えさやり・もようがえで動物たちをおせわ。特別な仕草を見つけたらカメラで撮って図鑑を集めるゲーム。',
+    url: 'https://zoo-rooms.pages.dev/',
+    icon: '/icons/zoo-rooms.svg',
+    category: '2d',
+    tag: 'おせわ・図鑑',
+    accent: '#E27D3B',
+  },
+  {
     id: 'orbit-loom',
     title: 'Orbit Loom',
     description:

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- 背景（クリーム色の壁＋パステルグリーンの芝生） -->
+  <rect width="128" height="128" rx="28" fill="#FFF8EB"/>
+  <path d="M0 84C34 76 94 76 128 84V128H0V84Z" fill="#BFE2A8"/>
+  <!-- 窓辺のほのかなドット装飾 -->
+  <circle cx="24" cy="26" r="3.5" fill="#F2E4CC"/>
+  <circle cx="104" cy="24" r="3" fill="#F2E4CC"/>
+  <circle cx="108" cy="46" r="2.5" fill="#F2E4CC"/>
+
+  <!-- 後ろのうさぎの耳っぽい草むらアクセント -->
+  <ellipse cx="30" cy="84" rx="16" ry="10" fill="#8CC67A"/>
+  <ellipse cx="98" cy="84" rx="15" ry="9" fill="#8CC67A"/>
+
+  <!-- かわいいレッサーパンダ（絵本調・濃い茶色のやさしい線） -->
+  <!-- 丸耳 -->
+  <circle cx="42" cy="44" r="12" fill="#D96B32" stroke="#4E3829" stroke-width="4"/>
+  <circle cx="42" cy="44" r="6" fill="#FFF5E6"/>
+  <circle cx="86" cy="44" r="12" fill="#D96B32" stroke="#4E3829" stroke-width="4"/>
+  <circle cx="86" cy="44" r="6" fill="#FFF5E6"/>
+
+  <!-- からだ -->
+  <ellipse cx="64" cy="94" rx="24" ry="18" fill="#5A3E2F" stroke="#4E3829" stroke-width="4"/>
+  <ellipse cx="64" cy="95" rx="14" ry="11" fill="#D96B32"/>
+
+  <!-- かお -->
+  <ellipse cx="64" cy="64" rx="28" ry="23" fill="#D96B32" stroke="#4E3829" stroke-width="4"/>
+  <!-- 眉の白い丸模様 -->
+  <ellipse cx="53" cy="54" rx="5" ry="3.4" fill="#FFF8EB"/>
+  <ellipse cx="75" cy="54" rx="5" ry="3.4" fill="#FFF8EB"/>
+  <!-- 口元の白いふわふわ -->
+  <ellipse cx="64" cy="73" rx="17" ry="11" fill="#FFF8EB"/>
+  <!-- ほっぺ -->
+  <ellipse cx="44" cy="69" rx="4.5" ry="2.8" fill="#F29B9B" opacity="0.8"/>
+  <ellipse cx="84" cy="69" rx="4.5" ry="2.8" fill="#F29B9B" opacity="0.8"/>
+  <!-- つぶらな目 -->
+  <circle cx="53" cy="63" r="3.4" fill="#4E3829"/>
+  <circle cx="52" cy="61.8" r="1.1" fill="#FFFFFF"/>
+  <circle cx="75" cy="63" r="3.4" fill="#4E3829"/>
+  <circle cx="74" cy="61.8" r="1.1" fill="#FFFFFF"/>
+  <!-- 鼻とニッコリ口 -->
+  <ellipse cx="64" cy="69" rx="3.4" ry="2.4" fill="#4E3829"/>
+  <path d="M59.5 74.2C61.2 76.2 63 76.2 64 74.8C65 76.2 66.8 76.2 68.5 74.2" stroke="#4E3829" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- キラキラ（ヒミツはっけん！） -->
+  <path d="M24 46L26.2 51.8L32 54L26.2 56.2L24 62L21.8 56.2L16 54L21.8 51.8L24 46Z" fill="#F0B93A"/>
+  <path d="M103 62L104.5 66L108.5 67.5L104.5 69L103 73L101.5 69L97.5 67.5L101.5 66L103 62Z" fill="#F0B93A"/>
+
+  <!-- 右下の小さなカメラバッジ -->
+  <g transform="translate(82 86)">
+    <rect x="0" y="5" width="32" height="23" rx="7" fill="#FFFFFF" stroke="#4E3829" stroke-width="3.2"/>
+    <path d="M9 5L11.5 1.5H20.5L23 5" fill="#FFFFFF" stroke="#4E3829" stroke-width="3.2" stroke-linejoin="round"/>
+    <circle cx="16" cy="16.5" r="6" fill="#4FA3D1" stroke="#4E3829" stroke-width="2.8"/>
+    <circle cx="14.4" cy="14.8" r="1.6" fill="#FFFFFF"/>
+  </g>
+</svg>
