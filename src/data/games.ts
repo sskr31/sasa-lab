@@ -33,7 +33,7 @@ export const GAMES: GameItem[] = [
     id: 'orbit-loom',
     title: 'Orbit Loom',
     description:
-      '角度と強さを決めて発射するだけ。惑星の重力にゆだねて光の軌道を織りなす、まったり宇宙サンドボックス。',
+      '角度と強さを決めて発射するだけ。惑星の重力にゆだねて光の軌道眺めるゲーム。',
     url: 'https://orbit-loom-sasa-lab-games.pages.dev/',
     icon: '/icons/orbit-loom.svg',
     category: '2d',
@@ -45,7 +45,7 @@ export const GAMES: GameItem[] = [
     title: 'ぽけっと つり',
     subtitle: 'Pocket Fishing',
     description:
-      'あさい・まんなか・ふかいをさぐっていろんな魚や色違いを釣ろう。自分だけの水族館をつくるつりゲーム。',
+      'あさい・まんなか・ふかいをさぐっていろんな魚や色違いを釣ろう。自分だけの水族館をつくる釣りゲーム。',
     url: 'https://pocket-fishing-swa.pages.dev/',
     icon: '/icons/pocket-fishing.png',
     category: '2d',
@@ -56,7 +56,7 @@ export const GAMES: GameItem[] = [
     id: 'sneaky-sweets',
     title: 'こっそりおやつ',
     description:
-      'こっそりつまみ食い（ズル）とコンボ爆発でまんぷくを目指す、ポップでかわいいパズル神経衰弱ゲーム。',
+      'こっそりつまみ食い（ズル）とコンボ爆発でまんぷくを目指す、パズル神経衰弱ゲーム。',
     url: 'https://sneaky-sweets.pages.dev/',
     icon: '/icons/sneaky-sweets.png',
     category: '2d',
@@ -68,7 +68,7 @@ export const GAMES: GameItem[] = [
     title: 'めいろでフィッシング！',
     subtitle: 'お宝つりあげ大作戦',
     description:
-      'いとをのばしておたからを釣り上げよう。直感的に遊べるめいろ＆つりパズル。',
+      'いとをのばしておたからを釣り上げよう。めいろ＆つりパズル。',
     url: 'https://maze-fishing.pages.dev/',
     icon: '/icons/maze-fishing.png',
     category: '2d',
@@ -90,7 +90,7 @@ export const GAMES: GameItem[] = [
     id: 'pattern-zoo',
     title: 'Woody Pattern Zoo',
     description:
-      '木製パターンブロックで動物や模様をつくる、あたたかみのある 3D Cozy パズル。',
+      '木製パターンブロックでお題を作るパズルゲーム',
     url: 'https://pattern-block-puzzule.pages.dev/',
     icon: '/icons/pattern-zoo.png',
     category: '3d',
@@ -102,7 +102,7 @@ export const GAMES: GameItem[] = [
     title: 'Loop Blocks',
     subtitle: 'ずらして そろえる つみきパズル',
     description:
-      'たて・よこにスライドして色をつなぐ、心地よい手触りの 3D 木製積木パズル。',
+      'たて・よこにスライドして色をつなぐ、3D 木製積木パズル。',
     url: 'https://loop-blocks.pages.dev/',
     icon: '/icons/loop-blocks.png',
     category: '3d',
@@ -113,7 +113,7 @@ export const GAMES: GameItem[] = [
     id: 'tetro-bento',
     title: 'Woody Tetro Bento',
     description:
-      '木製のお弁当箱にマットな5色のテトロミノ積木をぴったり詰める Cozy 3D パズル。',
+      '木製のお弁当箱にマットな5色のテトロミノ積木をぴったり詰めるブロックパズル。',
     url: 'https://polyomino-puzzule.pages.dev/',
     icon: '/icons/tetro-bento.png',
     category: '3d',
@@ -124,7 +124,7 @@ export const GAMES: GameItem[] = [
     id: 'woody-cube',
     title: 'Woody Cube',
     description:
-      'マットで落ち着いた質感の 3D 木製積木を組み立てて形をつくる立体パズル。',
+      '3D 木製積木を組み立ててお題の形をつくる立体パズル。',
     url: 'https://cube-puzzle-3ro.pages.dev/',
     icon: '/icons/woody-cube.png',
     category: '3d',
